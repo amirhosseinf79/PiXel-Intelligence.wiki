@@ -3,36 +3,6 @@
 
 A small smart Assistant. Anytime, Everywhere :)
 
-## Command & Tutorials
-- [Requirements](#requirements)
-- [App Features](#app-features)
-	- [Introduce](#introduce)
-	- [Joke Engine](#joke-engine)
-	- [Search Engine](#search-engine)
-	- [Ask Engine](#ask-engine)
-	- [Download Engine:](#download-engine)
-	- [Play Media Engine](#play-media-engine)
-	- [Send Message Engine](#send-message-engine)
-	- [Reminder Engine](#reminder-engine)
-	- [Manage reminders](#manage-reminders)
-	- [Favorite system](#favorite-system)
-	- [Movie Suggestion system](#movie-suggestion-system)
-	- [Translate Engine](#translate-engine)
-	- [Type anything](#type-anything)
-	- [App Control](#app-control)
-	- [Volume Control](#volume-control)
-	- [Keyboard Shortcut](#keyboard-shortcut)
-	- [Flexibility](#flexibility)
-- [Remote Control over Http](#remote-control-over-http)
-	- [Features](#features)
-- [AppConfig toturials](#appconfig-toturials)
-	* [AppConfig Sections](#appconfig-sections)
-	* [PATH](#path)
-	* [AnimeOut](#animeout)
-	* [web](#web)
-	* [main](#main)
-	* [movie_suggestion](#movie-suggestion)
-
 ## Requirements
 - Chrome Browser
 - Internet Download Manager
